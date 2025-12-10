@@ -1,4 +1,4 @@
-# marxistvalues.github.io
+# neomediavalist.github.io/marxistvalues/
 
 The MarxistValues Quiz measures and analyzes various aspects of marxist viewpoints over the course of 60 questions, with six axes of values. MarxistValues is based upon [LeftValues](https://leftvalues.github.io/).
 
