@@ -4,4 +4,4 @@ The MarxistValues Quiz measures and analyzes various aspects of marxist viewpoin
 
 ### License
 
-MarxistValues, like 8values, is licensed under the [MIT License](https://github.com/eurodengist/marxistvalues.github.io/blob/main/LICENSE).
+MarxistValues, like 8values, is licensed under the [MIT License](https://github.com/neomediavalist.github.io/marxistvalues/blob/main/LICENSE).
