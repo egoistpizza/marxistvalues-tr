@@ -1,7 +1,7 @@
 questions = [
     // Revolution - Reform
     {
-        "question": "Reforming capitalist society to achieve better rights for workers is desirable.",
+        "question": "İşçiler için daha iyi haklar elde etmek amacıyla kapitalist toplumda reform yapmak arzu edilebilir bir durumdur.",
         "effect": {
             "a": -5,
             "b": 0,
@@ -14,7 +14,7 @@ questions = [
         }
     },
     {
-        "question": "Revolution is the best way of achieving a socialist society.",
+        "question": "Devrim, sosyalist bir topluma ulaşmanın en iyi yoludur.",
         "effect": {
             "a": 10,
             "b": 0,
@@ -27,7 +27,7 @@ questions = [
         }
     },
     {
-        "question": "The negative consequences of a revolution generally outweigh the advantages.",
+        "question": "Bir devrimin olumsuz sonuçları genellikle avantajlarına ağır basar.",
         "effect": {
             "a": -10,
             "b": 0,
@@ -40,7 +40,7 @@ questions = [
         }
     },
     {
-        "question": "Liberal democracy is a viable way of achieving a socialist society.",
+        "question": "Liberal demokrasi, sosyalist bir topluma ulaşmak için geçerli (uygulanabilir) bir yoldur.",
         "effect": {
             "a": -10,
             "b": 0,
@@ -53,7 +53,7 @@ questions = [
         }
     },
     {
-        "question": "A socialist revolution is made inevitable by the conditions of capitalism.",
+        "question": "Kapitalizmin koşulları, sosyalist bir devrimi kaçınılmaz kılar.",
         "effect": {
             "a": 5,
             "b": 0,
@@ -66,7 +66,7 @@ questions = [
         }
     },
     {
-        "question": "Workplace democracy within capitalism is an acceptable alternative to a complete socialization of the economy.",
+        "question": "Kapitalizm içerisinde işyeri demokrasisi, ekonominin tamamen toplumsallaştırılmasına kabul edilebilir bir alternatiftir.",
         "effect": {
             "a": -10,
             "b": 0,
@@ -79,7 +79,7 @@ questions = [
         }
     },
     {
-        "question": "Revolutionary violence is acceptable as long as the final outcome is positive.",
+        "question": "Nihai sonuç olumlu olduğu sürece devrimci şiddet kabul edilebilirdir.",
         "effect": {
             "a": 5,
             "b": 0,
@@ -92,7 +92,7 @@ questions = [
         }
     },
     {
-        "question": "Redistributing wealth away from the wealthy through taxes is a viable way of defeating inequality.",
+        "question": "Serveti vergiler yoluyla zenginlerden alıp yeniden dağıtmak, eşitsizliği yenmenin geçerli bir yoludur.",
         "effect": {
             "a": -5,
             "b": 0,
@@ -105,7 +105,7 @@ questions = [
         }
     },
     {
-        "question": "Modern social democracy is a betrayal of left-wing values.",
+        "question": "Modern sosyal demokrasi, sol değerlere yapılmış bir ihanettir.",
         "effect": {
             "a": 5,
             "b": 0,
@@ -118,7 +118,7 @@ questions = [
         }
     },
     {
-        "question": "Oppressed peoples have the right to engage in a violent uprising when all other options have been exhausted.",
+        "question": "Ezilen halklar, diğer tüm seçenekler tükendiğinde şiddetli bir ayaklanmaya girişme hakkına sahiptir.",
         "effect": {
             "a": 5,
             "b": 0,
@@ -131,7 +131,7 @@ questions = [
         }
     },
     {
-        "question": "The capitalist state apparatus cannot be reformed or taken over; it must be completely smashed and replaced by a dictatorship of the proletariat.",
+        "question": "Kapitalist devlet aygıtı reforme edilemez veya devralınamaz; tamamen parçalanmalı ve yerini proletarya diktatörlüğüne bırakmalıdır.",
         "effect": {
             "a": 10,
             "b": 0,
@@ -144,7 +144,7 @@ questions = [
         }
     },
     {
-        "question": "Social reforms under capitalism are at best temporary concessions that ultimately strengthen the system by pacifying the working class.",
+        "question": "Kapitalizm altındaki sosyal reformlar, en iyi ihtimalle işçi sınıfını pasifize ederek nihayetinde sistemi güçlendiren geçici tavizlerdir.",
         "effect": {
             "a": 5,
             "b": 0,
@@ -157,7 +157,7 @@ questions = [
         }
     },
     {
-        "question": "A peaceful, parliamentary road to socialism is possible in countries with developed democratic institutions.",
+        "question": "Gelişmiş demokratik kurumlara sahip ülkelerde sosyalizme barışçıl ve parlamenter bir yoldan ulaşmak mümkündür.",
         "effect": {
             "a": -10,
             "b": 0,
@@ -170,7 +170,7 @@ questions = [
         }
     },
     {
-        "question": "The capitalist state can be gradually transformed into an instrument of the people through sustained electoral victories and progressive legislation.",
+        "question": "Kapitalist devlet, sürdürülebilir seçim zaferleri ve ilerici yasalar yoluyla kademeli olarak halkın bir aracına dönüştürülebilir.",
         "effect": {
             "a": -5,
             "b": 0,
@@ -183,7 +183,7 @@ questions = [
         }
     },
     {
-        "question": "Violent revolution is an outdated and counterproductive concept that alienates the masses and leads to unnecessary suffering.",
+        "question": "Şiddete dayalı (silahlı) devrim, kitleleri yabancılaştıran ve gereksiz acılara yol açan, modası geçmiş ve amaca zarar veren bir kavramdır.",
         "effect": {
             "a": -10,
             "b": 0,
@@ -197,7 +197,7 @@ questions = [
     },
     // Voluntarism - Economism
     {
-        "question": "Material conditions and needs are the dominant drive behind socioeconomic changes.",
+        "question": "Maddi koşullar ve ihtiyaçlar, sosyoekonomik değişimlerin arkasındaki temel itici güçtür.",
         "effect": {
             "a": 0,
             "b": -10,
@@ -210,7 +210,7 @@ questions = [
         }
     },
     {
-        "question": "Capitalism will induce its own demise through contradictions that result in crisis.",
+        "question": "Kapitalizm, krizle sonuçlanan çelişkiler yoluyla kendi sonunu getirecektir.",
         "effect": {
             "a": 0,
             "b": -5,
@@ -223,7 +223,7 @@ questions = [
         }
     },
     {
-        "question": "Society is chiefly driven by individuals and ideas.",
+        "question": "Toplum, esas olarak bireyler ve fikirler tarafından yönlendirilir.",
         "effect": {
             "a": 0,
             "b": 10,
@@ -236,7 +236,7 @@ questions = [
         }
     },
     {
-        "question": "A sufficiently determined revolutionary vanguard can successfully build socialism in any country, regardless of its economic development level.",
+        "question": "Yeterince kararlı bir devrimci öncü, ekonomik gelişmişlik düzeyi ne olursa olsun her ülkede sosyalizmi başarıyla inşa edebilir.",
         "effect": {
             "a": 0,
             "b": 10,
@@ -249,7 +249,7 @@ questions = [
         }
     },
     {
-        "question": "Historical progress is primarily determined by the development of productive forces, not by human consciousness or will.",
+        "question": "Tarihsel ilerleme, insan bilinci veya iradesiyle değil, öncelikli olarak üretici güçlerin gelişimi tarafından belirlenir.",
         "effect": {
             "a": 0,
             "b": -5,
@@ -262,7 +262,7 @@ questions = [
         }
     },
     {
-        "question": "Revolutionary optimism and political will are more important for socialist victory than waiting for 'ripe' economic conditions.",
+        "question": "Devrimci iyimserlik ve siyasi irade, sosyalist bir zafer için 'olgunlaşmış' ekonomik koşulları beklemekten daha önemlidir.",
         "effect": {
             "a": 0,
             "b": 5,
@@ -275,7 +275,7 @@ questions = [
         }
     },
     {
-        "question": "Attempting to accelerate history through sheer political will often leads to undesirable consequences and distortions.",
+        "question": "Tarihi salt siyasi iradeyle hızlandırmaya çalışmak, genellikle istenmeyen sonuçlara ve yozlaşmalara yol açar.",
         "effect": {
             "a": 0,
             "b": -5,
@@ -288,7 +288,7 @@ questions = [
         }
     },
     {
-        "question": "The success of socialist construction depends more on correct revolutionary theory and leadership than on objective economic factors.",
+        "question": "Sosyalist inşanın başarısı, nesnel ekonomik faktörlerden ziyade doğru devrimci teoriye ve liderliğe bağlıdır.",
         "effect": {
             "a": 0,
             "b": 5,
@@ -301,7 +301,7 @@ questions = [
         }
     },
     {
-        "question": "Major social transformations are inevitable results of economic development, not products of human design.",
+        "question": "Büyük toplumsal dönüşümler, insan tasarımı ürünler değil, ekonomik gelişimin kaçınılmaz sonuçlarıdır.",
         "effect": {
             "a": 0,
             "b": -5,
@@ -314,7 +314,7 @@ questions = [
         }
     },
     {
-        "question": "In revolutionary situations, the subjective factor (class consciousness, organization) can overcome temporary objective weaknesses.",
+        "question": "Devrimci durumlarda öznel faktör (sınıf bilinci, örgütlenme), geçici nesnel zayıflıkların üstesinden gelebilir.",
         "effect": {
             "a": 0,
             "b": 10,
@@ -327,7 +327,7 @@ questions = [
         }
     },
     {
-        "question": "The determined revolutionary will of a conscious vanguard is the ultimate decisive force in history, capable of overcoming any objective material obstacle.",
+        "question": "Bilinçli bir öncünün kararlı devrimci iradesi, her türlü nesnel maddi engeli aşabilen, tarihteki nihai belirleyici güçtür.",
         "effect": {
             "a": 5,
             "b": 5,
@@ -340,7 +340,7 @@ questions = [
         }
     },
     {
-        "question": "The pace of socialist construction is limited only by the consciousness and mobilization of the masses, not by a society's level of economic development.",
+        "question": "Sosyalist inşanın hızı, toplumun ekonomik gelişmişlik düzeyiyle değil, yalnızca kitlelerin bilinci ve seferberliğiyle sınırlıdır.",
         "effect": {
             "a": 0,
             "b": 10,
@@ -353,7 +353,7 @@ questions = [
         }
     },
     {
-        "question": "The political consciousness of the working class arises spontaneously and organically from its direct economic struggles on the shop floor.",
+        "question": "İşçi sınıfının siyasi bilinci, doğrudan üretim alanındaki ekonomik mücadelelerinden kendiliğinden ve organik olarak doğar.",
         "effect": {
             "a": 0,
             "b": -10,
@@ -366,7 +366,7 @@ questions = [
         }
     },
     {
-        "question": "The transition to socialism is a historical inevitability dictated by the unfolding of economic laws; the role of the party is to guide this natural process, not to force it.",
+        "question": "Sosyalizme geçiş, ekonomik yasaların işleyişinin dikte ettiği tarihsel bir zorunluluktur; partinin rolü bu doğal süreci zorlamak değil, ona rehberlik etmektir.",
         "effect": {
             "a": 0,
             "b": -5,
@@ -379,7 +379,7 @@ questions = [
         }
     },
     {
-        "question": "The primary evidence of a society's progress toward socialism is the growth of its productive forces and the material well-being of its people, not the intensity of its ideological campaigns.",
+        "question": "Bir toplumun sosyalizme doğru ilerlemesinin temel kanıtı ideolojik kampanyalarının yoğunluğu değil, üretici güçlerinin büyümesi ve halkının maddi refahıdır.",
         "effect": {
             "a": 0,
             "b": -5,
@@ -393,7 +393,7 @@ questions = [
     },
     // Central - Decentral
     {
-        "question": "An economy is generally designed better when it is organized bottom-up rather than top-down.",
+        "question": "Bir ekonomi, yukarıdan aşağıya (tepeden inmeci) olmaktan ziyade aşağıdan yukarıya doğru örgütlendiğinde genellikle daha iyi tasarlanır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -406,7 +406,7 @@ questions = [
         }
     },
     {
-        "question": "Local planners, rather than national planners, are more efficient at running a planned economy.",
+        "question": "Planlı bir ekonomiyi yürütmede ulusal planlamacılardan ziyade yerel planlamacılar daha verimlidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -419,7 +419,7 @@ questions = [
         }
     },
     {
-        "question": "A centrally planned economy based around computers is a concept worth investigating.",
+        "question": "Bilgisayarlar (sibernetik ağlar) etrafında şekillenen merkezi planlı bir ekonomi, araştırılmaya değer bir kavramdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -432,7 +432,7 @@ questions = [
         }
     },
     {
-        "question": "In underdeveloped societies a centrally planned economy is the best way to make rapid progress.",
+        "question": "Az gelişmiş toplumlarda merkezi planlı bir ekonomi, hızlı ilerleme kaydetmenin en iyi yoludur.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -445,7 +445,7 @@ questions = [
         }
     },
     {
-        "question": "The principles of workplace democracy and self-management are desirable.",
+        "question": "İşyeri demokrasisi ve özyönetim ilkeleri arzu edilmektedir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -458,7 +458,7 @@ questions = [
         }
     },
     {
-        "question": "The state can be best defined as a monopoly on violence and oppression.",
+        "question": "Devlet, en iyi şekilde bir şiddet ve baskı tekeli olarak tanımlanabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -471,7 +471,7 @@ questions = [
         }
     },
     {
-        "question": "A highly centralized planned economy is not socialism but rather state capitalism.",
+        "question": "Yüksek oranda merkezileşmiş planlı bir ekonomi sosyalizm değil, daha ziyade devlet kapitalizmidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -484,7 +484,7 @@ questions = [
         }
     },
     {
-        "question": "Bureaucracy and inefficiency are always inherent in centrally planned economies.",
+        "question": "Bürokrasi ve verimsizlik, merkezi planlı ekonomilerin her zaman doğasında vardır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -497,7 +497,7 @@ questions = [
         }
     },
     {
-        "question": "It is necessary to establish a dictatorship of the proletariat as a transitionary stage between capitalism and socialism.",
+        "question": "Kapitalizm ile sosyalizm arasında geçiş aşaması olarak bir proletarya diktatörlüğü kurmak zorunludur.",
         "effect": {
             "a": 0,
             "b": 5,
@@ -510,7 +510,7 @@ questions = [
         }
     },
     {
-        "question": "The government should be capable of assigning individuals to workplaces.",
+        "question": "Hükümet, bireyleri işyerlerine atayabilme (görevlendirebilme) yetkisine sahip olmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -523,7 +523,7 @@ questions = [
         }
     },
     {
-        "question": "A planned economy is impossible without a strong, centralized authority to collectivize resources, direct investment, and coordinate production for the entire nation.",
+        "question": "Kaynakları kolektifleştirecek, yatırımları yönlendirecek ve tüm ulus için üretimi koordine edecek güçlü, merkezi bir otorite olmadan planlı bir ekonomi imkansızdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -536,7 +536,7 @@ questions = [
         }
     },
     {
-        "question": "The self-management of individual factories or communes, without central oversight, leads to economic anarchy, group egoism, and the restoration of capitalist relations.",
+        "question": "Bireysel fabrikaların veya komünlerin merkezi gözetim olmaksızın kendi kendini yönetmesi (özyönetimi), ekonomik anarşiye, grup egoizmine ve kapitalist ilişkilerin restorasyonuna yol açar.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -549,7 +549,7 @@ questions = [
         }
     },
     {
-        "question": "Granting significant autonomy to regional or local bodies creates the conditions for the emergence of competing power centers and potential nationalist or separatist movements.",
+        "question": "Bölgesel veya yerel organlara önemli ölçüde özerklik tanımak, rekabet eden güç merkezlerinin ve potansiyel milliyetçi veya ayrılıkçı hareketlerin ortaya çıkmasına zemin hazırlar.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -562,7 +562,7 @@ questions = [
         }
     },
     {
-        "question": "Decentralization of security apparatuses creates militias and warlordism; the monopoly on legitimate force must be held exclusively by the central state under Party control.",
+        "question": "Güvenlik aygıtlarının yerelleşmesi milisler ve savaş ağalığı yaratır; meşru güç kullanma tekeli münhasıran Parti kontrolündeki merkezi devlette olmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -575,7 +575,7 @@ questions = [
         }
     },
     {
-        "question": "The financial and banking system is the lifeblood of the socialist economy, and its control must be absolutely centralized to prevent capital flight, local corruption, and speculative activities.",
+        "question": "Finans ve bankacılık sistemi sosyalist ekonominin can damarıdır ve sermaye kaçışını, yerel yolsuzluğu ve spekülatif faaliyetleri önlemek için kontrolü mutlak surette merkezileştirilmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -589,7 +589,7 @@ questions = [
     },
     // Internationalism - Patriotism
     {
-        "question": "A world socialist republic is a realistic and desirable goal.",
+        "question": "Bir dünya sosyalist cumhuriyeti, gerçekçi ve arzu edilen bir hedeftir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -602,7 +602,7 @@ questions = [
         }
     },
     {
-        "question": "Nationalism and patriotism are impulses that are unacceptable in a socialist society.",
+        "question": "Milliyetçilik ve vatanseverlik, sosyalist bir toplumda kabul edilemez dürtülerdir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -615,7 +615,7 @@ questions = [
         }
     },
     {
-        "question": "The global socialist movement should be led by a single party or organization.",
+        "question": "Küresel sosyalist hareket, tek bir parti veya örgüt tarafından yönetilmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -628,7 +628,7 @@ questions = [
         }
     },
     {
-        "question": "Foreign officials have no right to dictate policy in another country.",
+        "question": "Yabancı yetkililerin başka bir ülkede politika dikte etme hakkı yoktur.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -641,7 +641,7 @@ questions = [
         }
     },
     {
-        "question": "Open borders between likeminded socialist countries is desirable.",
+        "question": "Benzer görüşteki sosyalist ülkeler arasında açık sınırlar arzu edilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -654,7 +654,7 @@ questions = [
         }
     },
     {
-        "question": "Any socialist country should be dedicated to exporting their ideology abroad.",
+        "question": "Herhangi bir sosyalist ülke, ideolojisini yurtdışına ihraç etmeye adanmış olmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -667,7 +667,7 @@ questions = [
         }
     },
     {
-        "question": "People of similar cultures should unite in federations or confederations.",
+        "question": "Benzer kültürlere sahip halklar, federasyonlar veya konfederasyonlar çatısı altında birleşmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -680,7 +680,7 @@ questions = [
         }
     },
     {
-        "question": "The international proletariat belongs to no country.",
+        "question": "Uluslararası proletarya hiçbir ülkeye ait değildir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -693,7 +693,7 @@ questions = [
         }
     },
     {
-        "question": "National liberation, or self determination for all peoples, is a good concept.",
+        "question": "Ulusal kurtuluş veya tüm halkların kendi kaderini tayin hakkı, iyi bir kavramdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -706,7 +706,7 @@ questions = [
         }
     },
     {
-        "question": "I would be willing to sacrifice economic resources in my home country in order to help other countries.",
+        "question": "Başka ülkelere yardım etmek uğruna kendi ülkemdeki ekonomik kaynakları feda etmeye gönüllü olurum.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -719,7 +719,7 @@ questions = [
         }
     },
     {
-        "question": "The working man has no country; the very concept of the 'nation-state' is a bourgeois construct designed to divide the global proletariat.",
+        "question": "İşçinin vatanı yoktur; 'ulus-devlet' kavramının kendisi, küresel proletaryayı bölmek için tasarlanmış burjuva bir inşadır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -732,7 +732,7 @@ questions = [
         }
     },
     {
-        "question": "The interests of the global revolution must always take precedence over the perceived national interests of any single socialist state.",
+        "question": "Küresel devrimin çıkarları, her zaman herhangi bir sosyalist devletin algılanan ulusal çıkarlarının önünde gelmelidir.",
         "effect": {
             "a": 5,
             "b": 0,
@@ -745,7 +745,7 @@ questions = [
         }
     },
     {
-        "question": "National culture and traditions, when purged of their feudal and bourgeois elements, provide a vital and unique foundation for building a distinct socialist culture.",
+        "question": "Ulusal kültür ve gelenekler, feodal ve burjuva unsurlarından arındırıldıklarında, özgün bir sosyalist kültür inşa etmek için hayati ve eşsiz bir temel sağlar.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -758,7 +758,7 @@ questions = [
         }
     },
     {
-        "question": "While expressing solidarity, a socialist state cannot sacrifice the well-being of its own people to fund foreign revolutions or adhere to suicidal internationalist dogmas.",
+        "question": "Sosyalist bir devlet dayanışma ifade etse de, yabancı devrimleri finanse etmek veya intihara meyilli enternasyonalist dogmalara bağlı kalmak için kendi halkının refahını feda edemez.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -771,7 +771,7 @@ questions = [
         }
     },
     {
-        "question": "National sovereignty is a precious achievement of the socialist struggle and must be defended against all forms of foreign interference, whether economic, political, or cultural.",
+        "question": "Ulusal egemenlik, sosyalist mücadelenin değerli bir kazanımıdır ve ekonomik, siyasi veya kültürel her türlü yabancı müdahaleye karşı savunulmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -785,7 +785,7 @@ questions = [
     },
     // Party - Union
     {
-        "question": "Socialist political parties should participate in liberal democratic elections.",
+        "question": "Sosyalist siyasi partiler, liberal demokratik seçimlere katılmalıdır.",
         "effect": {
             "a": -5,
             "b": 0,
@@ -798,7 +798,7 @@ questions = [
         }
     },
     {
-        "question": "Trade unions and workers councils should form the basis of a socialist society.",
+        "question": "Sendikalar ve işçi konseyleri (sovyetler), sosyalist bir toplumun temelini oluşturmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -811,7 +811,7 @@ questions = [
         }
     },
     {
-        "question": "The leadership of political parties in the progression towards socialism will always lead to authoritarianism.",
+        "question": "Sosyalizme gidiş sürecinde siyasi partilerin liderliği her zaman otoriterliğe yol açacaktır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -824,7 +824,7 @@ questions = [
         }
     },
     {
-        "question": "Democratic centralism is an authoritarian organizational structure that disregards the masses.",
+        "question": "Demokratik merkeziyetçilik, kitleleri hiçe sayan otoriter bir örgütlenme yapısıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -837,7 +837,7 @@ questions = [
         }
     },
     {
-        "question": "Only a mass workers party can achieve any meaningful long-term goals.",
+        "question": "Ancak kitlesel bir işçi partisi uzun vadeli anlamlı hedeflere ulaşabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -850,7 +850,7 @@ questions = [
         }
     },
     {
-        "question": "Mass spontaneous actions are more effective than carefully planned actions.",
+        "question": "Kitlelerin kendiliğinden (spontane) eylemleri, dikkatlice planlanmış eylemlerden daha etkilidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -863,7 +863,7 @@ questions = [
         }
     },
     {
-        "question": "The fact that so many workers vote for bourgeois parties over socialist parties is proof that party politics are no longer relevant.",
+        "question": "Pek çok işçinin sosyalist partiler yerine burjuva partilerine oy vermesi, parti siyasetinin artık geçerli olmadığının kanıtıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -876,7 +876,7 @@ questions = [
         }
     },
     {
-        "question": "Socialist organizations are generally better off when organized loosely and decentrally.",
+        "question": "Sosyalist örgütler, genel olarak gevşek ve ademi merkeziyetçi bir şekilde örgütlendiklerinde daha iyi durumda olurlar.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -889,7 +889,7 @@ questions = [
         }
     },
     {
-        "question": "Trade unionism has been largely corrupted by the ruling class and is no longer a viable structure for a socialist organization.",
+        "question": "Sendikacılık büyük ölçüde egemen sınıf tarafından yozlaştırılmıştır ve sosyalist bir örgütlenme için artık elverişli bir yapı değildir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -902,7 +902,7 @@ questions = [
         }
     },
     {
-        "question": "The most effective path to workers' power is through building strong, militant trade unions rather than political parties.",
+        "question": "İşçi iktidarına giden en etkili yol, siyasi partilerden ziyade güçlü ve militan sendikalar inşa etmekten geçer.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -915,7 +915,7 @@ questions = [
         }
     },
     {
-        "question": "Trade unions, on their own, can only develop 'trade union consciousness,' and therefore must be under the direct political and ideological leadership of the revolutionary Party to achieve socialist aims.",
+        "question": "Sendikalar tek başlarına ancak bir 'sendikal bilinç' geliştirebilirler, bu nedenle sosyalist hedeflere ulaşmak için devrimci Partinin doğrudan siyasi ve ideolojik liderliği altında olmalıdırlar.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -928,7 +928,7 @@ questions = [
         }
     },
     {
-        "question": "The Party, as the vanguard of the proletariat, has a broader and more scientific understanding of the class struggle than any single union, which is limited to economistic demands.",
+        "question": "Proletaryanın öncüsü olarak Parti, sınıf mücadelesine dair, ekonomist taleplerle sınırlı kalan herhangi bir sendikadan daha geniş ve daha bilimsel bir anlayışa sahiptir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -941,7 +941,7 @@ questions = [
         }
     },
     {
-        "question": "Union leadership must be composed of disciplined Party members to ensure the union's activities align with the central political and economic objectives of the revolution.",
+        "question": "Sendika faaliyetlerinin, devrimin merkezi siyasi ve ekonomik hedefleriyle uyumlu olmasını sağlamak için sendika liderliği disiplinli Parti üyelerinden oluşmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -954,7 +954,7 @@ questions = [
         }
     },
     {
-        "question": "The ultimate loyalty of every union member must be to the Party and the socialist state it leads, not to the union as an independent organization.",
+        "question": "Her sendika üyesinin nihai sadakati, bağımsız bir örgüt olarak sendikaya değil, Partiye ve onun yönettiği sosyalist devlete olmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -967,7 +967,7 @@ questions = [
         }
     },
     {
-        "question": "Criticizing the Party's leadership from within a union platform is a form of factionalism that weakens proletarian unity and objectively aids the class enemy.",
+        "question": "Parti liderliğini bir sendika platformu içinden eleştirmek, proleter birliği zayıflatan ve nesnel olarak sınıf düşmanına yardım eden bir tür hizipçiliktir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -981,7 +981,7 @@ questions = [
     },
     // Proletariat - Peasantry
     {
-        "question": "The industrial working class should be the leading force in the socialist revolution.",
+        "question": "Sosyalist devrimde öncü güç sanayi işçi sınıfı olmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -994,7 +994,7 @@ questions = [
         }
     },
     {
-        "question": "In predominantly agrarian countries, the peasantry can play a leading revolutionary role.",
+        "question": "Ağırlıklı olarak tarım ülkelerinde köylülük devrimci öncü bir rol oynayabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1007,7 +1007,7 @@ questions = [
         }
     },
     {
-        "question": "Collectivization of agriculture should be implemented even against the will of the majority of peasants.",
+        "question": "Tarımın kolektifleştirilmesi, köylülerin çoğunluğunun iradesine karşı olsa dahi uygulanmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1020,7 +1020,7 @@ questions = [
         }
     },
     {
-        "question": "Urban workers have a more developed class consciousness than peasants due to their collective working conditions.",
+        "question": "Kentli işçiler, kolektif çalışma koşulları nedeniyle köylülere kıyasla daha gelişmiş bir sınıf bilincine sahiptir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1033,7 +1033,7 @@ questions = [
         }
     },
     {
-        "question": "Land should be redistributed to peasants as private property to gain their support for the revolution.",
+        "question": "Devrim için desteklerini kazanmak amacıyla toprak, köylülere özel mülkiyet olarak yeniden dağıtılmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1046,7 +1046,7 @@ questions = [
         }
     },
     {
-        "question": "Peasants are a conservative force that inherently opposes socialist transformation.",
+        "question": "Köylüler, doğası gereği sosyalist dönüşüme karşı çıkan muhafazakar bir güçtür.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1059,7 +1059,7 @@ questions = [
         }
     },
     {
-        "question": "The peasantry represents the majority in most countries and therefore their support is crucial for revolution.",
+        "question": "Köylülük çoğu ülkede çoğunluğu temsil eder ve bu nedenle devrim için destekleri çok önemlidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1072,7 +1072,7 @@ questions = [
         }
     },
     {
-        "question": "Voluntary cooperatives are preferable to forced collectivization in agricultural organization.",
+        "question": "Tarımsal örgütlenmede gönüllü kooperatifler, zorunlu kolektifleştirmeye tercih edilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1085,7 +1085,7 @@ questions = [
         }
     },
     {
-        "question": "Peasants' attachment to private property makes them unreliable allies for socialists.",
+        "question": "Köylülerin özel mülkiyete olan bağlılıkları, onları sosyalistler için güvenilmez müttefikler haline getirir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1098,7 +1098,7 @@ questions = [
         }
     },
     {
-        "question": "Socialist movements in predominantly peasant societies require different strategies than in industrialized ones.",
+        "question": "Ağırlıklı olarak köylü toplumlardaki sosyalist hareketler, sanayileşmiş olanlara kıyasla farklı stratejiler gerektirir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1111,7 +1111,7 @@ questions = [
         }
     },
     {
-        "question": "The peasantry, due to its scattered and petty-bourgeois nature, is inherently incapable of developing a revolutionary class consciousness and must be led by the urban proletariat.",
+        "question": "Köylülük, dağınık ve küçük burjuva doğası gereği, yapısal olarak devrimci bir sınıf bilinci geliştirmekten yoksundur ve kentli proletarya tarafından yönlendirilmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1124,7 +1124,7 @@ questions = [
         }
     },
     {
-        "question": "A Worker-Peasant Alliance fundamentally means the peasantry must subordinate its agrarian interests to the larger goals of socialist industrialization set by the proletarian state.",
+        "question": "İşçi-Köylü İttifakı temelde, köylülüğün kendi tarımsal çıkarlarını proleter devlet tarafından belirlenen daha geniş sosyalist sanayileşme hedeflerine tabi kılması anlamına gelir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1137,7 +1137,7 @@ questions = [
         }
     },
     {
-        "question": "The ultimate goal of the Worker-Peasant Alliance is not a permanent compromise but the eventual dissolution of the peasantry as a distinct class through industrialization and the creation of an agricultural proletariat.",
+        "question": "İşçi-Köylü İttifakının nihai hedefi kalıcı bir uzlaşma değil, sanayileşme ve bir tarım proletaryası yaratılması yoluyla köylülüğün ayrı bir sınıf olarak en nihayetinde tasfiye edilmesidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1150,7 +1150,7 @@ questions = [
         }
     },
     {
-        "question": "The peasantry's desire for private ownership of land is a fundamentally reactionary impulse that must be overcome to build socialism.",
+        "question": "Köylülüğün toprakta özel mülkiyet arzusu, sosyalizmi inşa etmek için aşılması gereken temelde gerici bir dürtüdür.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1163,7 +1163,7 @@ questions = [
         }
     },
     {
-        "question": "The peasantry, as the main producers of food, holds the strategic power to sustain or break a revolution, and their voluntary support is the true measure of a government's legitimacy.",
+        "question": "Gıdanın ana üreticileri olarak köylülük, devrimi sürdürme veya yıkma yönünde stratejik bir güce sahiptir ve onların gönüllü desteği, bir hükümetin meşruiyetinin gerçek ölçütüdür.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1177,7 +1177,7 @@ questions = [
     },
     // Conservative - Progressive
     {
-        "question": "Traditional family structures are the foundation of a stable society.",
+        "question": "Geleneksel aile yapıları istikrarlı bir toplumun temelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1190,7 +1190,7 @@ questions = [
         }
     },
     {
-        "question": "Men and women have inherently different roles in society.",
+        "question": "Erkekler ve kadınlar toplumda doğaları gereği farklı rollere sahiptir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1203,7 +1203,7 @@ questions = [
         }
     },
     {
-        "question": "A community is strongest when people uphold traditional moral values.",
+        "question": "Bir topluluk, ancak insanlar geleneksel ahlaki değerleri benimsediğinde en güçlü durumundadır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1216,7 +1216,7 @@ questions = [
         }
     },
     {
-        "question": "It is harmful to encourage children to question their gender identity.",
+        "question": "Çocukları toplumsal cinsiyet kimliklerini sorgulamaya teşvik etmek zararlıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1229,7 +1229,7 @@ questions = [
         }
     },
     {
-        "question": "Families can take many forms, and all should be equally respected.",
+        "question": "Aileler birçok biçim alabilir ve hepsi eşit derecede saygı görmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1242,7 +1242,7 @@ questions = [
         }
     },
     {
-        "question": "Gender roles are outdated and should be abolished.",
+        "question": "Toplumsal cinsiyet rolleri modası geçmiş kavramlardır ve ortadan kaldırılmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1255,7 +1255,7 @@ questions = [
         }
     },
     {
-        "question": "Public displays of sexuality should be accepted as normal.",
+        "question": "Cinselliğin alenen dışavurumu normal olarak kabul edilmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1268,7 +1268,7 @@ questions = [
         }
     },
     {
-        "question": "Preserving tradition should never come at the cost of equality and inclusion.",
+        "question": "Geleneği korumak, hiçbir zaman eşitlik ve kapsayıcılık pahasına olmamalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1281,7 +1281,7 @@ questions = [
         }
     },
     {
-        "question": "Modesty in dress and behavior should be valued over personal expression.",
+        "question": "Giyimde ve davranışta tevazu/ölçülülük, kişisel ifadeden daha değerli görülmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1294,7 +1294,7 @@ questions = [
         }
     },
     {
-        "question": "Marriage is primarily about raising children, not personal fulfillment.",
+        "question": "Evlilik temel olarak kişisel tatminle değil, çocuk yetiştirmekle ilgilidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1307,7 +1307,7 @@ questions = [
         }
     },
     {
-        "question": "Children should learn about diverse sexual orientations and identities at school.",
+        "question": "Çocuklar okulda farklı cinsel yönelimleri ve kimlikleri öğrenmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1320,7 +1320,7 @@ questions = [
         }
     },
     {
-        "question": "Society benefits when women and men share equal leadership roles.",
+        "question": "Kadınlar ve erkekler eşit liderlik rollerini paylaştığında toplum bundan fayda sağlar.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1333,7 +1333,7 @@ questions = [
         }
     },
     {
-        "question": "Divorce is a valid choice if a marriage no longer serves the people in it.",
+        "question": "Eğer bir evlilik artık içindeki kişilere hizmet etmiyorsa boşanma geçerli bir seçimdir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1346,7 +1346,7 @@ questions = [
         }
     },
     {
-        "question": "Marriage and parenthood are personal choices, not social obligations.",
+        "question": "Evlilik ve ebeveynlik toplumsal zorunluluklar değil, kişisel seçimlerdir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1359,7 +1359,7 @@ questions = [
         }
     },
     {
-        "question": "Same-sex couples should have the same rights to adoption as heterosexual couples.",
+        "question": "Eşcinsel çiftler, heteroseksüel çiftlerle aynı evlat edinme haklarına sahip olmalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1373,7 +1373,7 @@ questions = [
     },
     // Dogmatic - Pragmatic
     {
-        "question": "Socialism must abolish markets entirely, as they inevitably restore capitalism.",
+        "question": "Sosyalizm piyasaları tamamen ortadan kaldırmalıdır, zira bunlar kaçınılmaz olarak kapitalizmi restore eder.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1386,7 +1386,7 @@ questions = [
         }
     },
     {
-        "question": "Cooperation with capitalist states only strengthens imperialism.",
+        "question": "Kapitalist devletlerle işbirliği yapmak sadece emperyalizmi güçlendirir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1399,7 +1399,7 @@ questions = [
         }
     },
     {
-        "question": "The Soviet Union after Stalin was revisionist and no longer socialist.",
+        "question": "Stalin sonrası Sovyetler Birliği revizyonistti ve artık sosyalist değildi.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1412,7 +1412,7 @@ questions = [
         }
     },
     {
-        "question": "Class enemies must be eliminated, not integrated into socialist society.",
+        "question": "Sınıf düşmanları sosyalist topluma entegre edilmemeli, yok edilmelidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1425,7 +1425,7 @@ questions = [
         }
     },
     {
-        "question": "Market mechanisms can be used as tools to strengthen socialism.",
+        "question": "Piyasa mekanizmaları sosyalizmi güçlendirmek için araç olarak kullanılabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1438,7 +1438,7 @@ questions = [
         }
     },
     {
-        "question": "Limited private enterprise can coexist with socialism if the state leads overall.",
+        "question": "Genel olarak devletin öncülük etmesi koşuluyla, sınırlı özel girişim sosyalizmle bir arada var olabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1451,7 +1451,7 @@ questions = [
         }
     },
     {
-        "question": "Socialism must adapt to each country’s unique conditions.",
+        "question": "Sosyalizm, her ülkenin kendine özgü koşullarına uyum sağlamalıdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1464,7 +1464,7 @@ questions = [
         }
     },
     {
-        "question": "Foreign investment can benefit socialism if properly regulated.",
+        "question": "Doğru şekilde denetlendiği takdirde, yabancı yatırım sosyalizme fayda sağlayabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1477,7 +1477,7 @@ questions = [
         }
     },
     {
-        "question": "Opening up to global markets can accelerate socialist construction.",
+        "question": "Küresel pazarlara açılmak sosyalist inşayı hızlandırabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1490,7 +1490,7 @@ questions = [
         }
     },
     {
-        "question": "“It doesn’t matter if a cat is black or white, as long as it catches mice.”",
+        "question": "'Fare yakaladığı sürece kedinin siyah ya da beyaz olması fark etmez.'",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1503,7 +1503,7 @@ questions = [
         }
     },
     {
-        "question": "Rural collectivization is necessary to eliminate private property completely.",
+        "question": "Kırsal kolektifleştirme, özel mülkiyeti tamamen ortadan kaldırmak için gereklidir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1516,7 +1516,7 @@ questions = [
         }
     },
     {
-        "question": "Once private profit exists, socialism has already been lost.",
+        "question": "Özel kârın var olduğu noktada, sosyalizm çoktan kaybedilmiş demektir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1529,7 +1529,7 @@ questions = [
         }
     },
     {
-        "question": "Reform is always the first step toward restoring capitalism.",
+        "question": "Reform, her zaman kapitalizmin restorasyonuna giden ilk adımdır.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1542,7 +1542,7 @@ questions = [
         }
     },
     {
-        "question": "Allowing farmers private plots can increase productivity within socialism.",
+        "question": "Çiftçilere özel araziler (parseller) tahsis etmek, sosyalizm içerisinde verimliliği artırabilir.",
         "effect": {
             "a": 0,
             "b": 0,
@@ -1555,7 +1555,7 @@ questions = [
         }
     },
     {
-        "question": "International trade is necessary for modernization and progress.",
+        "question": "Modernleşme ve ilerleme için uluslararası ticaret gereklidir.",
         "effect": {
             "a": 0,
             "b": 0,

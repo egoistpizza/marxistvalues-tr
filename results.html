@@ -4,7 +4,7 @@
 <head>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700%7CRoboto:400,700" rel="stylesheet">
     <link href='style.css' rel='stylesheet' type='text/css'>
-    <title>MarxistValues 2.1 Results</title>
+    <title>MarxistValues 2.1 Sonuçları</title>
     <link rel="icon" type="image/svg" href="icon.svg">
     <link rel="shortcut icon" type="image/svg" href="icon.svg">
     <meta charset="utf-8">
@@ -14,7 +14,7 @@
 
 <body>
 
-    <h1>MarxistValues 2.1<br>Results</h1>
+    <h1>MarxistValues 2.1<br>Sonuçları</h1>
 
     <h2><span class="weight-300" id="a-label"></span></h2>
     <div class="axis">
@@ -104,20 +104,19 @@
         </div>
         <img id="img-pragmatic" src="value_images/pragmatic.svg" height="128pt" />
     </div>
-    <h2>Closest Match: <span class="weight-300" id="ideology-label"></span></h2>
+    <h2>En Yakın Eşleşme: <span class="weight-300" id="ideology-label"></span></h2>
     <h3><span class="weight-300" id="ideodesc-label"></span></h3>
-    <p><br>You can download the image with the results below.</p>
+    <p><br>Aşağıdaki sonuçlarınızı içeren görseli indirebilirsiniz.</p>
 
-    <h2>Next closest matches</h2>
-    <p>With your closest match as 100% and farthest as 0%, here is how closely you
-        matched the other ideologies.</p>
+    <h2>Diğer yakın eşleşmeler</h2>
+    <p>En yakın eşleşmeniz %100 ve en uzak eşleşmeniz %0 olarak alındığında, diğer ideolojilerle ne kadar eşleştiğiniz aşağıda belirtilmiştir.</p>
 
     <dl id="next-matches"></dl>
 
-    <img id="banner-image" src="" alt="MarxistValues Results" style="max-width: 100%; height: auto; display: block; margin: 0 auto; border: 3px solid #222; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+    <img id="banner-image" src="" alt="MarxistValues Sonuçları" style="max-width: 100%; height: auto; display: block; margin: 0 auto; border: 3px solid #222; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
     <canvas id="banner" width=820 height=1360 style="font-family:Montserrat; display:none;"></canvas>
     <button class="button" onclick="location.href='index.html';"
-        style="background-color: #2196f3; margin-top: 20px;">Back</button> <br>
+        style="background-color: #2196f3; margin-top: 20px;">Geri</button> <br>
     <!-- JavaScript for the test itself -->
     <script type="application/javascript"></script>
     <script>
@@ -185,111 +184,111 @@
 
         const ideologyTexts = {
             'Orthodox-Marxism': {
-                name: 'Orthodox Marxism',
-                desc: 'Orthodox Marxism is a form of Marxism associated with Karl Kautsky, emphasizing scientific socialism, historical materialism, and the inevitability of capitalism’s collapse. It stresses that socialism must arise through class struggle and mass political organization, but often within a parliamentary framework, rejecting both reformist opportunism and premature revolutionary adventurism.'
+                name: 'Ortodoks Marksizm',
+                desc: 'Ortodoks Marksizm, Karl Kautsky ile ilişkilendirilen, bilimsel sosyalizmi, tarihsel materyalizmi ve kapitalizmin çöküşünün kaçınılmazlığını vurgulayan bir Marksizm biçimidir. Sosyalizmin, sınıf mücadelesi ve kitlesel siyasi örgütlenme yoluyla, ancak sıklıkla parlamenter bir çerçeve içinde ortaya çıkması gerektiğini vurgular; hem reformist oportünizmi hem de erken devrimci maceracılığı reddeder.'
             },
             'Leninism': {
-                name: 'Leninism',
-                desc: 'Leninism is a form of Marxism developed by Vladimir Lenin, advocating a vanguard party to lead the working class in seizing state power. It emphasizes democratic centralism, revolutionary discipline, and the necessity of smashing the capitalist state apparatus to establish a dictatorship of the proletariat as a transitional step toward socialism and communism.'
+                name: 'Leninizm',
+                desc: 'Leninizm, Vladimir Lenin tarafından geliştirilen, işçi sınıfına devlet iktidarını ele geçirmede öncülük edecek bir öncü partiyi savunan bir Marksizm biçimidir. Demokratik merkeziyetçiliği, devrimci disiplini ve sosyalizme ile komünizme doğru geçici bir adım olarak proletarya diktatörlüğünü kurmak için kapitalist devlet aygıtının parçalanması gerekliliğini vurgular.'
             },
             'Marxism-Leninism': {
-                name: 'Marxism-Leninism', 
-                desc: 'Marxism-Leninism is a form of Marxist theory synthesized by Lenin and further codified under Stalin, combining Marx’s economic analysis with Lenin’s vanguardist politics. It became the official ideology of the Soviet Union, stressing centralized party leadership, state planning, proletarian dictatorship, and the belief that socialism must be built within a single country before global revolution.'
+                name: 'Marksizm-Leninizm', 
+                desc: 'Marksizm-Leninizm, Lenin tarafından sentezlenen ve Stalin döneminde daha da sistemleştirilen, Marx\'ın ekonomik analizini Lenin\'in öncü politikalarıyla birleştiren bir Marksist teoridir. Merkezi parti liderliğini, devlet planlamasını, proletarya diktatörlüğünü ve küresel devrimden önce sosyalizmin tek bir ülkede inşa edilmesi gerektiği inancını vurgulayarak Sovyetler Birliği\'nin resmi ideolojisi olmuştur.'
             },
             'Trotskyism': {
-                name: 'Orthodox Trotskyism',
-                desc: 'Orthodox Trotskyism is a form of Marxism rooted in Leon Trotsky’s theories, particularly permanent revolution and opposition to Stalinist bureaucratization. It holds that socialism cannot be built in one country but requires international revolution. Orthodox Trotskyists stress the need for workers’ democracy, transitional demands, and critique Stalinist regimes as “degenerated” or “deformed workers’ states.”'
+                name: 'Ortodoks Troçkizm',
+                desc: 'Ortodoks Troçkizm, Lev Troçki\'nin teorilerine, özellikle sürekli devrim ve Stalinist bürokratikleşmeye karşı muhalefete dayanan bir Marksizm biçimidir. Sosyalizmin tek bir ülkede inşa edilemeyeceğini, uluslararası devrim gerektirdiğini savunur. Ortodoks Troçkistler işçi demokrasisi ve geçiş taleplerinin gerekliliğini vurgular; Stalinist rejimleri "yozlaşmış" veya "deforme olmuş işçi devletleri" olarak eleştirir.'
             },
             'Council-Communism': {
-                name: 'Council Communism', 
-                desc: 'Council Communism is a form of Marxist socialism emphasizing workers’ councils as the true organs of proletarian power. Emerging in opposition to both social democracy and Leninist party structures, it advocates direct democracy and self-management. Council communists reject hierarchical party leadership, insisting the working class must itself directly control production, politics, and revolutionary struggle.'
+                name: 'Konsey Komünizmi', 
+                desc: 'Konsey Komünizmi, işçi konseylerini (sovyetleri) proleter iktidarın gerçek organları olarak vurgulayan bir Marksist sosyalizm biçimidir. Hem sosyal demokrasiye hem de Leninist parti yapılarına muhalefet olarak ortaya çıkmış, doğrudan demokrasiyi ve özyönetimi savunur. Konsey komünistleri, hiyerarşik parti liderliğini reddederek, işçi sınıfının üretimi, siyaseti ve devrimci mücadeleyi doğrudan kendisinin kontrol etmesi gerektiğinde ısrar ederler.'
             },
             'MZT': {
-                name: 'Mao Zedong Thought',
-                desc: "Mao Zedong Thought is a form of Marxism-Leninism adapted by Mao Zedong to Chinese conditions, emphasizing the revolutionary role of the peasantry, protracted people’s war, and mass mobilization. It stresses ideological struggle, continuous revolution under socialism, and the centrality of the Communist Party. Maoism influenced global revolutionary movements, particularly in agrarian and postcolonial societies."
+                name: 'Mao Zedong Düşüncesi',
+                desc: "Mao Zedong Düşüncesi, Marksizm-Leninizm'in Mao Zedong tarafından Çin koşullarına uyarlanmış bir biçimidir ve köylülüğün devrimci rolünü, uzun süreli halk savaşını ve kitle seferberliğini vurgular. İdeolojik mücadeleyi, sosyalizm altında sürekli devrimi ve Komünist Parti'nin merkeziliğini öne çıkarır. Maoizm, başta tarım toplumları ve sömürgecilik sonrası toplumlar olmak üzere küresel devrimci hareketleri etkilemiştir."
             },
             'MLM': {
-                name: 'Marxism-Leninism-Maoism',
-                desc: "Marxism-Leninism-Maoism is a form of Marxism-Leninism developed under Abimael Guzmán (Chairman Gonzalo) and the Communist Party of Peru. It emphasizes the universality of people’s war, the militarization of the party, and the absolute centrality of ideological struggle. Gonzalo Thought adapts Maoism to Peru’s conditions, asserting leadership through disciplined, revolutionary violence toward global communism."
+                name: 'Marksizm-Leninizm-Maoizm',
+                desc: "Marksizm-Leninizm-Maoizm, Abimael Guzmán (Başkan Gonzalo) ve Peru Komünist Partisi liderliğinde geliştirilmiş bir Marksizm-Leninizm biçimidir. Halk savaşının evrenselliğini, partinin askerileştirilmesini ve ideolojik mücadelenin mutlak merkeziliğini vurgular. Gonzalo Düşüncesi, küresel komünizme doğru ilerlerken disiplinli devrimci şiddet yoluyla liderliği savunarak Maoizm'i Peru koşullarına uyarlar."
             },
             'Libertarian-Communism': {
-                name: 'Libertarian Communism',
-                desc: 'Libertarian Communism is a form of socialism advocating a stateless, classless society based on direct democracy, voluntary cooperation, and common ownership. Rejecting both capitalism and authoritarian socialism, it stresses decentralization, workers’ self-management, and the abolition of wage labor. Libertarian communists envision freedom through collective self-organization, often influenced by anarchist and councilist traditions of struggle.'
+                name: 'Liberter Komünizm',
+                desc: 'Liberter Komünizm, doğrudan demokrasi, gönüllü işbirliği ve ortak mülkiyete dayalı, devletsiz ve sınıfsız bir toplumu savunan bir sosyalizm biçimidir. Hem kapitalizmi hem de otoriter sosyalizmi reddederek, ademi merkeziyetçiliği, işçi özyönetimini ve ücretli emeğin kaldırılmasını vurgular. Liberter komünistler, anarşist ve konseyci mücadele geleneklerinden etkilenerek, özgürlüğün kolektif öz-örgütlenme yoluyla sağlanacağını tahayyül ederler.'
             },
             'Luxemburgism': {
-                name: 'Luxemburgism', 
-                desc: 'Luxemburgism is a form of Marxism based on Rosa Luxemburg’s theories, emphasizing mass strikes, spontaneous working-class action, and grassroots democracy. Luxemburgists criticize both reformist gradualism and Leninist centralism, arguing that socialism can only be achieved through the self-emancipation of workers. They stress revolutionary spontaneity over rigid party control, while rejecting authoritarian forms of socialism.'
+                name: 'Lüksemburgizm', 
+                desc: 'Lüksemburgizm, Rosa Luxemburg\'un teorilerine dayanan; kitlesel grevleri, işçi sınıfının kendiliğinden eylemini ve taban demokrasisini vurgulayan bir Marksizm biçimidir. Lüksemburgistler, sosyalizmin ancak işçilerin kendi kurtuluşlarını kendilerinin sağlamasıyla başarılabileceğini savunarak hem reformist aşamacılığı hem de Leninist merkeziyetçiliği eleştirir. Otoriter sosyalizm biçimlerini reddederken, devrimci kendiliğindenliği katı parti kontrolüne tercih ederler.'
             },
             'Titoism': {
-                name: 'Titoism',
-                desc: 'Titoism is a form of Marxism-Leninism associated with Josip Broz Tito, marked by its independence from Soviet control and emphasis on workers’ self-management. Emerging in Yugoslavia, it rejected Stalinist centralization while maintaining a socialist, one-party system. Titoism promoted non-alignment in international politics and experimented with decentralized economic planning through worker cooperatives and local autonomy.'
+                name: 'Titoizm',
+                desc: 'Titoizm, Josip Broz Tito ile ilişkilendirilen, Sovyet kontrolünden bağımsızlığı ve işçi özyönetimini vurgulayan bir Marksizm-Leninizm biçimidir. Yugoslavya\'da ortaya çıkmış, sosyalist ve tek partili sistemi korurken Stalinist merkeziyetçiliği reddetmiştir. Titoizm, uluslararası siyasette bağlantısızlığı teşvik etmiş ve işçi kooperatifleri ile yerel özerklik aracılığıyla ademi merkezi ekonomik planlamayı denemiştir.'
             },
             'Hoxhaism': {
-                name: 'Hoxhaism',
-                desc: 'Hoxhaism is a form of anti-revisionist Marxism-Leninism developed under Enver Hoxha in Albania, characterized by strict adherence to Stalin’s legacy. It rejects both Soviet de-Stalinization and Maoist innovations, advocating centralized planning, ideological purity, and rigid anti-imperialism. Hoxhaism stresses autarky and doctrinal orthodoxy as essential to preserving a genuine socialist society against revisionist tendencies.'
+                name: 'Hocaizm',
+                desc: 'Hocaizm, Enver Hoca yönetimindeki Arnavutluk\'ta geliştirilen ve Stalin\'in mirasına sıkı sıkıya bağlılıkla karakterize edilen anti-revizyonist bir Marksizm-Leninizm biçimidir. Hem Sovyet destalinizasyonunu hem de Maoist yenilikleri reddederek merkezi planlamayı, ideolojik saflığı ve katı anti-emperyalizmi savunur. Hocaizm, gerçek bir sosyalist toplumu revizyonist eğilimlere karşı korumak için otarşinin ve doktriner ortodoksinin şart olduğunu vurgular.'
             },
             'Eurocommunism': {
-                name: 'Eurocommunism', 
-                desc: 'Eurocommunism is a form of communism that emerged in Western Europe during the Cold War, advocating independence from Soviet influence. It emphasized pluralist democracy, gradual reform, and alliances with broader progressive movements within parliamentary systems. Eurocommunists rejected authoritarian socialism, seeking to blend Marxist ideals with liberal democratic institutions while pursuing social justice and equality.'
+                name: 'Avrokomünizm', 
+                desc: 'Avrokomünizm, Soğuk Savaş döneminde Batı Avrupa\'da ortaya çıkan ve Sovyet etkisinden bağımsızlığı savunan bir komünizm biçimidir. Çoğulcu demokrasiyi, kademeli reformu ve parlamenter sistemler içindeki daha geniş ilerici hareketlerle ittifakları vurgulamıştır. Avrokomünistler otoriter sosyalizmi reddederek, sosyal adalet ve eşitliği takip ederken Marksist idealleri liberal demokratik kurumlarla harmanlamayı amaçlamışlardır.'
             },
             'Sankarism': {
-                name: 'Sankarism',
-                desc: 'Sankarism is a form of socialist ideology developed by Thomas Sankara in Burkina Faso, blending Marxism with African anti-imperialism, feminism, and environmentalism. It emphasizes self-reliance, popular participation, and the rejection of neocolonial dependency. Sankarism prioritizes land reform, women’s liberation, and grassroots democracy, aiming to transform postcolonial societies through radical social, political, and cultural change.'
+                name: 'Sankarizm',
+                desc: 'Sankarizm, Thomas Sankara tarafından Burkina Faso\'da geliştirilen, Marksizm\'i Afrika anti-emperyalizmi, feminizm ve çevrecilikle harmanlayan sosyalist bir ideolojidir. Öz yeterliliği, halk katılımını ve yeni-sömürgeci bağımlılığın reddini vurgular. Sankarizm; toprak reformunu, kadın kurtuluşunu ve taban demokrasisini önceliklendirerek sömürgecilik sonrası toplumları radikal sosyal, politik ve kültürel değişimler yoluyla dönüştürmeyi amaçlar.'
             },
             'Juche': {
                 name: 'Juche',
-                desc: 'Juche is a form of Marxism-Leninism developed in North Korea under Kim Il-sung, emphasizing national self-reliance and independence from foreign influence. While rooted in socialist theory, it stresses the primacy of political ideology, the role of leadership, and the centrality of the nation. Juche places sovereignty and autonomy above traditional internationalist Marxist principles.'
+                desc: 'Juche, Kuzey Kore\'de Kim İl-sung yönetimi altında geliştirilen, ulusal öz yeterliliği ve dış etkilerden bağımsızlığı vurgulayan bir Marksizm-Leninizm biçimidir. Kökleri sosyalist teoriye dayansa da siyasi ideolojinin önceliğini, liderliğin rolünü ve ulusun merkeziliğini vurgular. Juche, egemenliği ve özerkliği geleneksel enternasyonalist Marksist ilkelerin üzerinde tutar.'
             },
             'Bordigism': {
-                name: 'Bordigism', 
-                desc: 'Bordigism is a form of Marxism derived from Amadeo Bordiga’s theories, emphasizing strict adherence to Marxist orthodoxy and hostility toward opportunism. Bordigists reject parliamentary politics, trade-union reformism, and personality cults, insisting on a disciplined revolutionary party. They stress that socialism can only emerge after capitalism’s global collapse, with the party guiding but not substituting workers.'
+                name: 'Bordigizm', 
+                desc: 'Bordigizm, Amadeo Bordiga\'nın teorilerinden türeyen, Marksist ortodoksiye sıkı bağlılığı ve oportünizme karşı düşmanlığı vurgulayan bir Marksizm biçimidir. Bordigistler parlamenter siyaseti, sendikal reformizmi ve kişi kültlerini reddederek disiplinli bir devrimci partide ısrar ederler. Sosyalizmin ancak kapitalizmin küresel çöküşünden sonra ortaya çıkabileceğini ve partinin işçilere öncülük etmesi ancak onların yerini almaması gerektiğini vurgularlar.'
             },
             'Right-Opposition': {
-                name: 'Marxism-Leninism (RO)', 
-                desc: 'Marxism-Leninism (Right Opposition) is a form of Marxism-Leninism associated with Nikolai Bukharin, advocating continuation of the New Economic Policy and a strategic alliance with the peasantry. It emphasized gradual industrialization and more balanced economic development while maintaining the Communist Party’s leadership, standing in contrast to Stalin’s forced collectivization and rapid industrial drive.'
+                name: 'Marksizm-Leninizm (Sağ Muhalefet)', 
+                desc: 'Marksizm-Leninizm (Sağ Muhalefet), Nikolay Buharin ile ilişkilendirilen, Yeni Ekonomi Politikası\'nın (NEP) devamını ve köylülükle stratejik bir ittifakı savunan bir Marksizm-Leninizm biçimidir. Stalin\'in zorunlu kolektifleştirme ve hızlı sanayileşme hamlesine tezat oluşturacak şekilde, Komünist Parti\'nin liderliğini sürdürürken kademeli sanayileşmeyi ve daha dengeli bir ekonomik kalkınmayı vurgulamıştır.'
             },
             'Gramscianism': {
-                name: 'Gramscianism', 
-                desc: 'Gramscianism is a form of Marxism based on Antonio Gramsci’s ideas, emphasizing cultural hegemony and the role of ideology in sustaining class dominance. It highlights the importance of civil society, intellectuals, and consent in political power. Gramscianism argues that revolutionary change requires building counter-hegemony within cultural and social institutions, not merely seizing state power.'
+                name: 'Gramscianizm', 
+                desc: 'Gramscianizm, Antonio Gramsci\'nin fikirlerine dayanan, kültürel hegemonyayı ve ideolojinin sınıf hakimiyetini sürdürmedeki rolünü vurgulayan bir Marksizm biçimidir. Sivil toplumun, aydınların ve siyasi iktidarda rızanın önemini ön plana çıkarır. Gramscianizm, devrimci değişimin yalnızca devlet iktidarını ele geçirmeyi değil, kültürel ve sosyal kurumlar içinde karşı-hegemonya inşa etmeyi gerektirdiğini savunur.'
             },
             'Post-Marxism': {
-                name: 'Post-Marxism', 
-                desc: 'Post-Marxism is a form of leftist thought that critiques and transcends traditional Marxism, incorporating post-structuralist and postmodernist insights. It emphasizes discourse, identity, and plural struggles beyond class alone. Post-Marxists argue capitalism cannot be analyzed solely in economic terms, and they promote decentralized, democratic, and cultural strategies for achieving social transformation in modern societies.'
+                name: 'Post-Marksizm', 
+                desc: 'Post-Marksizm, post-yapısalcı ve postmodernist kavrayışları bünyesine katarak geleneksel Marksizm\'i eleştiren ve onu aşmaya çalışan bir sol düşünce biçimidir. Söylemi, kimliği ve sadece sınıfın ötesindeki çoğulcu mücadeleleri vurgular. Post-Marksistler, kapitalizmin yalnızca ekonomik terimlerle analiz edilemeyeceğini savunur ve modern toplumlarda sosyal dönüşüme ulaşmak için ademi merkezi, demokratik ve kültürel stratejileri desteklerler.'
             },
             'Posadism': {
-                name: 'Posadism', 
-                desc: 'Posadism is a form of Trotskyism associated with J. Posadas, combining Marxist theory with unconventional ideas. It upheld permanent revolution and workers’ democracy but became known for controversial positions such as viewing nuclear war as potentially revolutionary and speculating on extraterrestrial life. Posadism emphasized faith in humanity’s capacity for radical transformation of society.'
+                name: 'Posadizm', 
+                desc: 'Posadizm, J. Posadas ile ilişkilendirilen, Marksist teoriyi alışılmadık fikirlerle birleştiren bir Troçkizm biçimidir. Sürekli devrimi ve işçi demokrasisini savunmakla birlikte, nükleer savaşı potansiyel olarak devrimci bir araç olarak görmesi ve dünya dışı yaşam üzerine spekülasyonları gibi tartışmalı görüşleriyle tanınmıştır. Posadizm, insanlığın toplumu radikal bir şekilde dönüştürme kapasitesine olan inancı vurgulamıştır.'
             },
             'Shachtmanism': {
-                name: 'Shachtmanism', 
-                desc: 'Shachtmanism is a form of Trotskyism developed by Max Shachtman, notable for its theory that the Soviet Union was not a workers’ state but a bureaucratic collectivist society. Shachtmanists emphasized democratic socialism, working-class independence, and rejection of both Stalinism and reformist collaboration, while advocating strategies that balanced revolutionary principles with broader democratic struggles.'
+                name: 'Shachtmanizm', 
+                desc: 'Shachtmanizm, Max Shachtman tarafından geliştirilen ve Sovyetler Birliği\'nin bir işçi devleti değil, bürokratik kolektivist bir toplum olduğu teorisiyle öne çıkan bir Troçkizm biçimidir. Shachtmanistler, devrimci ilkeleri daha geniş demokratik mücadelelerle dengeleyen stratejileri savunurken, demokratik sosyalizmi, işçi sınıfının bağımsızlığını ve hem Stalinizm\'in hem de reformist işbirlikçiliğin reddini vurgulamışlardır.'
             },
             'Pabloism': {
-                name: 'Pabloism', 
-                desc: 'Pabloism is a form of Trotskyism named after Michel Pablo, emphasizing deep entryism into mass workers’ and nationalist movements. It held that revolutionary processes could emerge within existing communist, social-democratic, or anti-colonial parties. Pabloism sought to adapt Trotskyist strategy to postwar realities, promoting flexible tactics while still maintaining commitment to international socialist revolution.'
+                name: 'Pabloizm', 
+                desc: 'Pabloizm, adını Michel Pablo\'dan alan, kitlesel işçi hareketlerine ve milliyetçi hareketlere derinlemesine sızmayı (entrizm) vurgulayan bir Troçkizm biçimidir. Devrimci süreçlerin mevcut komünist, sosyal demokrat veya anti-kolonyal partiler içinde ortaya çıkabileceğini savunmuştur. Pabloizm, uluslararası sosyalist devrime olan bağlılığını korurken, Troçkist stratejiyi savaş sonrası gerçekliklere uyarlamayı ve esnek taktikleri teşvik etmeyi amaçlamıştır.'
             },
             'Dengism': {
-                name: 'Socialism with Chinese Characteristics', 
-                desc: 'Socialism with Chinese Characteristics is a form of Marxism-Leninism adapted to China’s national conditions under Deng Xiaoping and his successors. It integrates socialist ideology with market-oriented reforms, emphasizing economic modernization, state-led development, and Communist Party control.'
+                name: 'Çin Özellikleri Taşıyan Sosyalizm', 
+                desc: 'Çin Özellikleri Taşıyan Sosyalizm, Deng Şiaoping ve halefleri yönetiminde Marksizm-Leninizm\'in Çin\'in ulusal koşullarına uyarlanmış bir biçimidir. Sosyalist ideolojiyi piyasa odaklı reformlarla bütünleştirir; ekonomik modernleşmeyi, devlet öncülüğünde kalkınmayı ve Komünist Parti kontrolünü vurgular.'
             }
         }
 
         document.getElementById('a-label').innerHTML = setLabel(revolution, 
-            "Extremely Revolutionary,Very Revolutionary,Revolutionary,Neutral,Reformist,Very Reformist,Extremely Reformist")
+            "Aşırı Devrimci,Çok Devrimci,Devrimci,Tarafsız,Reformist,Çok Reformist,Aşırı Reformist")
         document.getElementById('b-label').innerHTML = setLabel(voluntaristic, 
-            "Extremely Voluntarist,Very Voluntarist,Voluntarist,Neutral,Economist,Very Economist,Extremely Economist")
+            "Aşırı Volontarist,Çok Volontarist,Volontarist,Tarafsız,Ekonomist,Çok Ekonomist,Aşırı Ekonomist")
         document.getElementById('c-label').innerHTML = setLabel(central, 
-            "Extremely Centralist,Very Centralist,Centralist,Neutral,Decentralist,Very Decentralist,Extremely Decentralist")
+            "Aşırı Merkeziyetçi,Çok Merkeziyetçi,Merkeziyetçi,Tarafsız,Ademi Merkeziyetçi,Çok Ademi Merkeziyetçi,Aşırı Ademi Merkeziyetçi")
         document.getElementById('d-label').innerHTML = setLabel(international, 
-            "Extremely Internationalist,Very Internationalist,Internationalist,Neutral,Patriotic,Very Patriotic,Extremely Patriotic")
+            "Aşırı Enternasyonalist,Çok Enternasyonalist,Enternasyonalist,Tarafsız,Vatansever,Çok Vatansever,Aşırı Vatansever")
         document.getElementById('e-label').innerHTML = setLabel(party, 
-            "Extremely Partisan,Very Partisan,Partisan,Neutral,Unionist,Very Unionist,Extremely Unionist")
+            "Aşırı Partici,Çok Partici,Partici,Tarafsız,Sendikacı,Çok Sendikacı,Aşırı Sendikacı")
         document.getElementById('f-label').innerHTML = setLabel(proletarian, 
-            "Extremely Proletarian,Very Proletarian,Proletarian,Neutral,Peasant,Very Peasant,Extremely Peasant")
+            "Aşırı Proleter,Çok Proleter,Proleter,Tarafsız,Köylü,Çok Köylü,Aşırı Köylü")
         document.getElementById('g-label').innerHTML = setLabel(conservative, 
-            "Extremely Conservative,Very Conservative,Conservative,Neutral,Progressive,Very Progressive,Extremely Progressive")
+            "Aşırı Muhafazakar,Çok Muhafazakar,Muhafazakar,Tarafsız,İlerici,Çok İlerici,Aşırı İlerici")
         document.getElementById('h-label').innerHTML = setLabel(dogmatic, 
-            "Extremely Dogmatic,Very Dogmatic,Dogmatic,Neutral,Pragmatic,Very Pragmatic,Extremely Pragmatic")
+            "Aşırı Dogmatik,Çok Dogmatik,Dogmatik,Tarafsız,Pragmatik,Çok Pragmatik,Aşırı Pragmatik")
 
         console.log('Values:', revolution, voluntaristic, central, international, party, proletarian, conservative, dogmatic)
         console.log('Ideologies object:', ideologies)
@@ -376,10 +375,10 @@
                 const relativeDistance = 1 - (indexAndDistance.distance - closestDistance) / distanceSpan;
                 const relativeDistancePercent = Math.round(relativeDistance * 1000) / 10;
                 
-                nextMatchesHTML += '<dt>' + ideology + ': ' + relativeDistancePercent + '%</dt>';
+                nextMatchesHTML += '<dt>' + ideology + ': %' + relativeDistancePercent + '</dt>';
 
             } else {
-                console.log('Missing ideology text for:', name);
+                console.log('Eksik ideoloji metni:', name);
             }
         }
 
@@ -552,7 +551,7 @@
             document.getElementById("banner-image").src = c.toDataURL();
             c.style.display = 'block';
             }).catch(error => {
-                console.error('Error loading images:', error);
+                console.error('Görseller yüklenirken hata oluştu:', error);
             });
         }
     </script>

@@ -1,5 +1,5 @@
 const ideologies = {
-  'Orthodox-Marxism': {
+  'Ortodoks-Marksizm': {
     a: 40,
     b: 26,
     c: 63,
@@ -9,7 +9,7 @@ const ideologies = {
     g: 22,
     h: 55
   },
-  'Leninism': {
+  'Leninizm': {
     a: 90,
     b: 62,
     c: 82,
@@ -19,7 +19,7 @@ const ideologies = {
     g: 25,
     h: 25
   },
-  'Marxism-Leninism': {
+  'Marksizm-Leninizm': {
     a: 89,
     b: 66,
     c: 89,
@@ -29,7 +29,7 @@ const ideologies = {
     g: 70,
     h: 50
   },
-  'Trotskyism': {
+  'Troçkizm': {
     a: 81,
     b: 48,
     c: 51,
@@ -39,7 +39,7 @@ const ideologies = {
     g: 14,
     h: 77
   },
-  'Council-Communism': {
+  'Konsey-Komünizmi': {
     a: 85,
     b: 15,
     c: 20,
@@ -49,7 +49,7 @@ const ideologies = {
     g: 4,
     h: 87
   },
-  'MZT': {
+  'MZD': {
     a: 92,
     b: 68,
     c: 84,
@@ -69,7 +69,7 @@ const ideologies = {
     g: 75,
     h: 100
   },
-  'Libertarian-Communism': {
+  'Liberter-Komünizm': {
     a: 86,
     b: 36,
     c: 3,
@@ -79,7 +79,7 @@ const ideologies = {
     g: 0,
     h: 82
   },
-  'Luxemburgism': {
+  'Lüksemburgizm': {
     a: 88,
     b: 37,
     c: 50,
@@ -89,7 +89,7 @@ const ideologies = {
     g: 14,
     h: 68
   },
-  'Titoism': {
+  'Titoizm': {
     a: 86,
     b: 50,
     c: 28,
@@ -99,7 +99,7 @@ const ideologies = {
     g: 58,
     h: 10
   },
-  'Hoxhaism': {
+  'Hocaizm': {
     a: 96,
     b: 70,
     c: 90,
@@ -109,7 +109,7 @@ const ideologies = {
     g: 94,
     h: 100
   },
-  'Eurocommunism': {
+  'Avrokomünizm': {
     a: 13,
     b: 43,
     c: 27,
@@ -119,7 +119,7 @@ const ideologies = {
     g: 17,
     h: 0
   },
-  'Sankarism': {
+  'Sankarizm': {
     a: 90,
     b: 60,
     c: 50,
@@ -139,7 +139,7 @@ const ideologies = {
     g: 93,
     h: 82
   },
-  'Bordigism': {
+  'Bordigizm': {
     a: 91,
     b: 19,
     c: 73,
@@ -149,7 +149,7 @@ const ideologies = {
     g: 18,
     h: 90
   },
-  'Right-Opposition': {
+  'Sağ-Muhalefet': {
     a: 84,
     b: 32,
     c: 75,
@@ -159,7 +159,7 @@ const ideologies = {
     g: 50,
     h: 17
   },
-  'Gramscianism': {
+  'Gramscianizm': {
     a: 70,
     b: 49,
     c: 46,
@@ -169,7 +169,7 @@ const ideologies = {
     g: 17,
     h: 55
   },
-  'Post-Marxism': {
+  'Post-Marksizm': {
     a: 23,
     b: 39,
     c: 20,
@@ -179,7 +179,7 @@ const ideologies = {
     g: 0,
     h: 33
   },
-  'Posadism': {
+  'Posadizm': {
     a: 96,
     b: 66,
     c: 80,
@@ -189,7 +189,7 @@ const ideologies = {
     g: 10,
     h: 92
   },
-  'Shachtmanism': {
+  'Shachtmanizm': {
     a: 24,
     b: 32,
     c: 22,
@@ -199,7 +199,7 @@ const ideologies = {
     g: 13,
     h: 27
   },
-  'Pabloism': {
+  'Pabloizm': {
     a: 85,
     b: 62,
     c: 80,
@@ -209,7 +209,7 @@ const ideologies = {
     g: 10,
     h: 93
   },
-  'Dengism': {
+  'Dengizm': {
     a: 50,
     b: 28,
     c: 60,

@@ -4,7 +4,7 @@
 <head>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700%7CRoboto:400,700" rel="stylesheet">
     <link href='style.css' rel='stylesheet' type='text/css'>
-    <title>MarxistValues Quiz</title>
+    <title>MarxistValues Testi</title>
     <link rel="icon" type="image/svg" href="icon.svg">
     <link rel="shortcut icon" type="image/svg" href="icon.svg">
     <meta charset="utf-8">
@@ -13,20 +13,20 @@
 <body>
     <script type="application/javascript" src="questions.js"></script>
 
-    <h2 style="text-align:center;" id="question-number">Loading...</h2>
+    <h2 style="text-align:center;" id="question-number">Yükleniyor...</h2>
     <p class="question" id="question-text"></p>
     <button class="button" onclick="nextQuestion( 1.0)"
-        style="background-color: #1b5e20;">Strongly Agree</button> <br>
+        style="background-color: #1b5e20;">Kesinlikle Katılıyorum</button> <br>
     <button class="button" onclick="nextQuestion( 0.5)"
-        style="background-color: #4caf50;">Agree</button> <br>
+        style="background-color: #4caf50;">Katılıyorum</button> <br>
     <button class="button" onclick="nextQuestion( 0.0)"
-        style="background-color: #bbbbbb;">Neutral/Unsure</button> <br>
+        style="background-color: #bbbbbb;">Tarafsız / Kararsız</button> <br>
     <button class="button" onclick="nextQuestion(-0.5)"
-        style="background-color: #f44336;">Disagree</button> <br>
+        style="background-color: #f44336;">Katılmıyorum</button> <br>
     <button class="button" onclick="nextQuestion(-1.0)"
-        style="background-color: #b71c1c;">Strongly Disagree</button> <br>
-    <button class="small_button" onclick="prevQuestion()" id="back_button">Back</button>
-    <button class="small_button_off" id="back_button_off">Back</button>
+        style="background-color: #b71c1c;">Kesinlikle Katılmıyorum</button> <br>
+    <button class="small_button" onclick="prevQuestion()" id="back_button">Geri</button>
+    <button class="small_button_off" id="back_button_off">Geri</button>
     <br>
 
     <!-- JavaScript for the test itself -->
@@ -44,7 +44,7 @@
     function initQuestion () {
         const currentQuestion = questions[qn[qi]]
         document.getElementById('question-text').innerHTML = currentQuestion.question
-        document.getElementById('question-number').innerHTML = `Question ${qi + 1} of ${questions.length}`
+        document.getElementById('question-number').innerHTML = `Soru ${qi + 1} / ${questions.length}`
         
         if (qi === 0) {
             document.getElementById('back_button').style.display = 'none'
