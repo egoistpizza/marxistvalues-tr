@@ -183,27 +183,27 @@
         const dogmatic = parseFloat(getQueryVariable('h')) || 0
 
         const ideologyTexts = {
-            'Orthodox-Marxism': {
+            'Ortodoks-Marksizm': {
                 name: 'Ortodoks Marksizm',
                 desc: 'Ortodoks Marksizm, Karl Kautsky ile ilişkilendirilen, bilimsel sosyalizmi, tarihsel materyalizmi ve kapitalizmin çöküşünün kaçınılmazlığını vurgulayan bir Marksizm biçimidir. Sosyalizmin, sınıf mücadelesi ve kitlesel siyasi örgütlenme yoluyla, ancak sıklıkla parlamenter bir çerçeve içinde ortaya çıkması gerektiğini vurgular; hem reformist oportünizmi hem de erken devrimci maceracılığı reddeder.'
             },
-            'Leninism': {
+            'Leninizm': {
                 name: 'Leninizm',
                 desc: 'Leninizm, Vladimir Lenin tarafından geliştirilen, işçi sınıfına devlet iktidarını ele geçirmede öncülük edecek bir öncü partiyi savunan bir Marksizm biçimidir. Demokratik merkeziyetçiliği, devrimci disiplini ve sosyalizme ile komünizme doğru geçici bir adım olarak proletarya diktatörlüğünü kurmak için kapitalist devlet aygıtının parçalanması gerekliliğini vurgular.'
             },
-            'Marxism-Leninism': {
+            'Marksizm-Leninizm': {
                 name: 'Marksizm-Leninizm', 
                 desc: 'Marksizm-Leninizm, Lenin tarafından sentezlenen ve Stalin döneminde daha da sistemleştirilen, Marx\'ın ekonomik analizini Lenin\'in öncü politikalarıyla birleştiren bir Marksist teoridir. Merkezi parti liderliğini, devlet planlamasını, proletarya diktatörlüğünü ve küresel devrimden önce sosyalizmin tek bir ülkede inşa edilmesi gerektiği inancını vurgulayarak Sovyetler Birliği\'nin resmi ideolojisi olmuştur.'
             },
-            'Trotskyism': {
+            'Troçkizm': {
                 name: 'Ortodoks Troçkizm',
                 desc: 'Ortodoks Troçkizm, Lev Troçki\'nin teorilerine, özellikle sürekli devrim ve Stalinist bürokratikleşmeye karşı muhalefete dayanan bir Marksizm biçimidir. Sosyalizmin tek bir ülkede inşa edilemeyeceğini, uluslararası devrim gerektirdiğini savunur. Ortodoks Troçkistler işçi demokrasisi ve geçiş taleplerinin gerekliliğini vurgular; Stalinist rejimleri "yozlaşmış" veya "deforme olmuş işçi devletleri" olarak eleştirir.'
             },
-            'Council-Communism': {
+            'Konsey-Komünizmi': {
                 name: 'Konsey Komünizmi', 
                 desc: 'Konsey Komünizmi, işçi konseylerini (sovyetleri) proleter iktidarın gerçek organları olarak vurgulayan bir Marksist sosyalizm biçimidir. Hem sosyal demokrasiye hem de Leninist parti yapılarına muhalefet olarak ortaya çıkmış, doğrudan demokrasiyi ve özyönetimi savunur. Konsey komünistleri, hiyerarşik parti liderliğini reddederek, işçi sınıfının üretimi, siyaseti ve devrimci mücadeleyi doğrudan kendisinin kontrol etmesi gerektiğinde ısrar ederler.'
             },
-            'MZT': {
+            'MZD': {
                 name: 'Mao Zedong Düşüncesi',
                 desc: "Mao Zedong Düşüncesi, Marksizm-Leninizm'in Mao Zedong tarafından Çin koşullarına uyarlanmış bir biçimidir ve köylülüğün devrimci rolünü, uzun süreli halk savaşını ve kitle seferberliğini vurgular. İdeolojik mücadeleyi, sosyalizm altında sürekli devrimi ve Komünist Parti'nin merkeziliğini öne çıkarır. Maoizm, başta tarım toplumları ve sömürgecilik sonrası toplumlar olmak üzere küresel devrimci hareketleri etkilemiştir."
             },
@@ -211,23 +211,23 @@
                 name: 'Marksizm-Leninizm-Maoizm',
                 desc: "Marksizm-Leninizm-Maoizm, Abimael Guzmán (Başkan Gonzalo) ve Peru Komünist Partisi liderliğinde geliştirilmiş bir Marksizm-Leninizm biçimidir. Halk savaşının evrenselliğini, partinin askerileştirilmesini ve ideolojik mücadelenin mutlak merkeziliğini vurgular. Gonzalo Düşüncesi, küresel komünizme doğru ilerlerken disiplinli devrimci şiddet yoluyla liderliği savunarak Maoizm'i Peru koşullarına uyarlar."
             },
-            'Libertarian-Communism': {
+            'Liberter-Komünizm': {
                 name: 'Liberter Komünizm',
                 desc: 'Liberter Komünizm, doğrudan demokrasi, gönüllü işbirliği ve ortak mülkiyete dayalı, devletsiz ve sınıfsız bir toplumu savunan bir sosyalizm biçimidir. Hem kapitalizmi hem de otoriter sosyalizmi reddederek, ademi merkeziyetçiliği, işçi özyönetimini ve ücretli emeğin kaldırılmasını vurgular. Liberter komünistler, anarşist ve konseyci mücadele geleneklerinden etkilenerek, özgürlüğün kolektif öz-örgütlenme yoluyla sağlanacağını tahayyül ederler.'
             },
-            'Luxemburgism': {
+            'Lüksemburgizm': {
                 name: 'Lüksemburgizm', 
                 desc: 'Lüksemburgizm, Rosa Luxemburg\'un teorilerine dayanan; kitlesel grevleri, işçi sınıfının kendiliğinden eylemini ve taban demokrasisini vurgulayan bir Marksizm biçimidir. Lüksemburgistler, sosyalizmin ancak işçilerin kendi kurtuluşlarını kendilerinin sağlamasıyla başarılabileceğini savunarak hem reformist aşamacılığı hem de Leninist merkeziyetçiliği eleştirir. Otoriter sosyalizm biçimlerini reddederken, devrimci kendiliğindenliği katı parti kontrolüne tercih ederler.'
             },
-            'Titoism': {
+            'Titoizm': {
                 name: 'Titoizm',
                 desc: 'Titoizm, Josip Broz Tito ile ilişkilendirilen, Sovyet kontrolünden bağımsızlığı ve işçi özyönetimini vurgulayan bir Marksizm-Leninizm biçimidir. Yugoslavya\'da ortaya çıkmış, sosyalist ve tek partili sistemi korurken Stalinist merkeziyetçiliği reddetmiştir. Titoizm, uluslararası siyasette bağlantısızlığı teşvik etmiş ve işçi kooperatifleri ile yerel özerklik aracılığıyla ademi merkezi ekonomik planlamayı denemiştir.'
             },
-            'Hoxhaism': {
+            'Hocaizm': {
                 name: 'Hocaizm',
                 desc: 'Hocaizm, Enver Hoca yönetimindeki Arnavutluk\'ta geliştirilen ve Stalin\'in mirasına sıkı sıkıya bağlılıkla karakterize edilen anti-revizyonist bir Marksizm-Leninizm biçimidir. Hem Sovyet destalinizasyonunu hem de Maoist yenilikleri reddederek merkezi planlamayı, ideolojik saflığı ve katı anti-emperyalizmi savunur. Hocaizm, gerçek bir sosyalist toplumu revizyonist eğilimlere karşı korumak için otarşinin ve doktriner ortodoksinin şart olduğunu vurgular.'
             },
-            'Eurocommunism': {
+            'Avrokomünizm': {
                 name: 'Avrokomünizm', 
                 desc: 'Avrokomünizm, Soğuk Savaş döneminde Batı Avrupa\'da ortaya çıkan ve Sovyet etkisinden bağımsızlığı savunan bir komünizm biçimidir. Çoğulcu demokrasiyi, kademeli reformu ve parlamenter sistemler içindeki daha geniş ilerici hareketlerle ittifakları vurgulamıştır. Avrokomünistler otoriter sosyalizmi reddederek, sosyal adalet ve eşitliği takip ederken Marksist idealleri liberal demokratik kurumlarla harmanlamayı amaçlamışlardır.'
             },
@@ -239,35 +239,35 @@
                 name: 'Juche',
                 desc: 'Juche, Kuzey Kore\'de Kim İl-sung yönetimi altında geliştirilen, ulusal öz yeterliliği ve dış etkilerden bağımsızlığı vurgulayan bir Marksizm-Leninizm biçimidir. Kökleri sosyalist teoriye dayansa da siyasi ideolojinin önceliğini, liderliğin rolünü ve ulusun merkeziliğini vurgular. Juche, egemenliği ve özerkliği geleneksel enternasyonalist Marksist ilkelerin üzerinde tutar.'
             },
-            'Bordigism': {
+            'Bordigizm': {
                 name: 'Bordigizm', 
                 desc: 'Bordigizm, Amadeo Bordiga\'nın teorilerinden türeyen, Marksist ortodoksiye sıkı bağlılığı ve oportünizme karşı düşmanlığı vurgulayan bir Marksizm biçimidir. Bordigistler parlamenter siyaseti, sendikal reformizmi ve kişi kültlerini reddederek disiplinli bir devrimci partide ısrar ederler. Sosyalizmin ancak kapitalizmin küresel çöküşünden sonra ortaya çıkabileceğini ve partinin işçilere öncülük etmesi ancak onların yerini almaması gerektiğini vurgularlar.'
             },
-            'Right-Opposition': {
+            'Sağ-Muhalefet': {
                 name: 'Marksizm-Leninizm (Sağ Muhalefet)', 
                 desc: 'Marksizm-Leninizm (Sağ Muhalefet), Nikolay Buharin ile ilişkilendirilen, Yeni Ekonomi Politikası\'nın (NEP) devamını ve köylülükle stratejik bir ittifakı savunan bir Marksizm-Leninizm biçimidir. Stalin\'in zorunlu kolektifleştirme ve hızlı sanayileşme hamlesine tezat oluşturacak şekilde, Komünist Parti\'nin liderliğini sürdürürken kademeli sanayileşmeyi ve daha dengeli bir ekonomik kalkınmayı vurgulamıştır.'
             },
-            'Gramscianism': {
+            'Gramscianizm': {
                 name: 'Gramscianizm', 
                 desc: 'Gramscianizm, Antonio Gramsci\'nin fikirlerine dayanan, kültürel hegemonyayı ve ideolojinin sınıf hakimiyetini sürdürmedeki rolünü vurgulayan bir Marksizm biçimidir. Sivil toplumun, aydınların ve siyasi iktidarda rızanın önemini ön plana çıkarır. Gramscianizm, devrimci değişimin yalnızca devlet iktidarını ele geçirmeyi değil, kültürel ve sosyal kurumlar içinde karşı-hegemonya inşa etmeyi gerektirdiğini savunur.'
             },
-            'Post-Marxism': {
+            'Post-Marksizm': {
                 name: 'Post-Marksizm', 
                 desc: 'Post-Marksizm, post-yapısalcı ve postmodernist kavrayışları bünyesine katarak geleneksel Marksizm\'i eleştiren ve onu aşmaya çalışan bir sol düşünce biçimidir. Söylemi, kimliği ve sadece sınıfın ötesindeki çoğulcu mücadeleleri vurgular. Post-Marksistler, kapitalizmin yalnızca ekonomik terimlerle analiz edilemeyeceğini savunur ve modern toplumlarda sosyal dönüşüme ulaşmak için ademi merkezi, demokratik ve kültürel stratejileri desteklerler.'
             },
-            'Posadism': {
+            'Posadizm': {
                 name: 'Posadizm', 
                 desc: 'Posadizm, J. Posadas ile ilişkilendirilen, Marksist teoriyi alışılmadık fikirlerle birleştiren bir Troçkizm biçimidir. Sürekli devrimi ve işçi demokrasisini savunmakla birlikte, nükleer savaşı potansiyel olarak devrimci bir araç olarak görmesi ve dünya dışı yaşam üzerine spekülasyonları gibi tartışmalı görüşleriyle tanınmıştır. Posadizm, insanlığın toplumu radikal bir şekilde dönüştürme kapasitesine olan inancı vurgulamıştır.'
             },
-            'Shachtmanism': {
+            'Shachtmanizm': {
                 name: 'Shachtmanizm', 
                 desc: 'Shachtmanizm, Max Shachtman tarafından geliştirilen ve Sovyetler Birliği\'nin bir işçi devleti değil, bürokratik kolektivist bir toplum olduğu teorisiyle öne çıkan bir Troçkizm biçimidir. Shachtmanistler, devrimci ilkeleri daha geniş demokratik mücadelelerle dengeleyen stratejileri savunurken, demokratik sosyalizmi, işçi sınıfının bağımsızlığını ve hem Stalinizm\'in hem de reformist işbirlikçiliğin reddini vurgulamışlardır.'
             },
-            'Pabloism': {
+            'Pabloizm': {
                 name: 'Pabloizm', 
                 desc: 'Pabloizm, adını Michel Pablo\'dan alan, kitlesel işçi hareketlerine ve milliyetçi hareketlere derinlemesine sızmayı (entrizm) vurgulayan bir Troçkizm biçimidir. Devrimci süreçlerin mevcut komünist, sosyal demokrat veya anti-kolonyal partiler içinde ortaya çıkabileceğini savunmuştur. Pabloizm, uluslararası sosyalist devrime olan bağlılığını korurken, Troçkist stratejiyi savaş sonrası gerçekliklere uyarlamayı ve esnek taktikleri teşvik etmeyi amaçlamıştır.'
             },
-            'Dengism': {
+            'Dengizm': {
                 name: 'Çin Özellikleri Taşıyan Sosyalizm', 
                 desc: 'Çin Özellikleri Taşıyan Sosyalizm, Deng Şiaoping ve halefleri yönetiminde Marksizm-Leninizm\'in Çin\'in ulusal koşullarına uyarlanmış bir biçimidir. Sosyalist ideolojiyi piyasa odaklı reformlarla bütünleştirir; ekonomik modernleşmeyi, devlet öncülüğünde kalkınmayı ve Komünist Parti kontrolünü vurgular.'
             }
